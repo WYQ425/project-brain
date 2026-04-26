@@ -11,7 +11,6 @@ Use this skill to create and maintain a **repo-local, agent-shared project brain
 
 - `gstack` handles workflow continuity and execution rhythm
 - recent-memory tools handle short-range recall
-- compilers/distillers handle long-range pattern extraction
 - **`AI-BRAIN/` holds the repo-visible truth that every agent can read**
 
 If tool memory and `AI-BRAIN/` conflict, **trust `AI-BRAIN/` first** unless the repo files are obviously stale and can be corrected from verified evidence.
@@ -222,14 +221,6 @@ Write for future scanning, not literary completeness.
 ### With recent-memory tools
 - use them for short-range recall
 - do not treat them as the only source of truth
-
-### With knowledge compilers or distillers
-- compile patterns from sessions and logs
-- sync durable outputs back into:
-  - `RULES.md`
-  - `DECISIONS.md`
-  - `PITFALLS.md`
-  - `LESSONS.md`
 
 ### With subagents
 - every substantial handoff should be written into `HANDOFF.md` or `NOW.md`
